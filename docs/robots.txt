@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhmbmrup.github.io/cisco-workspace-app-guide/sitemap.xml
