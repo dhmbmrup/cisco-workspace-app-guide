@@ -1,5 +1,8 @@
 # Cisco Workspace App — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Cisco Workspace App setup guide](https://dhmbmrup.github.io/cisco-workspace-app-guide/)
+
 ---
 
 <table>
